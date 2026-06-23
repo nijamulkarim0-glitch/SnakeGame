@@ -1,0 +1,108 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #f7f7f2;
+
+    font-family: Arial, sans-serif;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* =========================
+   SCORE CONTAINER
+========================= */
+
+.score-container {
+    background: #222;
+    color: white;
+
+    padding: 15px;
+
+    text-align: center;
+
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* =========================
+   GAME CONTAINER
+========================= */
+
+#game-board {
+    width: 600px;
+    height: 600px;
+
+    background: white;
+
+    display: grid;
+
+    grid-template-rows: repeat(25, 1fr);
+    grid-template-columns: repeat(25, 1fr);
+
+    border: 2px solid #ddd;
+}
+
+/* =========================
+   SNAKE
+========================= */
+
+.snake {
+    background: red;
+}
+
+/* =========================
+   FOOD
+========================= */
+
+.food {
+    background: limegreen;
+    border-radius: 50%;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    #game-board {
+        width: 90vw;
+        height: 90vw;
+        max-width: 600px;
+        max-height: 600px;
+    }
+
+    .score-container {
+        font-size: 1.2rem;
+    }
+}
